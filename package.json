@@ -4,7 +4,8 @@
   "private": true,
   "description": "Cashsugar — статичный макет каталога заданий с выплатами",
   "scripts": {
-    "dev": "npx --yes serve public -l 3000",
-    "start": "npx --yes serve public -l $PORT"
+    "dev": "cp cashsugar.html public/index.html && npx --yes serve public -l 3000",
+    "sync": "cp cashsugar.html public/index.html",
+    "deploy": "cp cashsugar.html public/index.html && npx --yes vercel deploy --prod"
   }
 }
