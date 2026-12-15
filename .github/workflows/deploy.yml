@@ -13,6 +13,7 @@ permissions:
 
 jobs:
   deploy:
+    if: false  # деплой идёт на Vercel; поменяйте на true, если захотите GitHub Pages
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
