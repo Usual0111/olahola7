@@ -1,0 +1,9 @@
+{
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/tasks", "destination": "/index.html" },
+    { "source": "/business", "destination": "/index.html" }
+  ]
+}

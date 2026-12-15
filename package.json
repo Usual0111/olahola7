@@ -1,0 +1,10 @@
+{
+  "name": "cashsugar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cashsugar — статичный макет каталога заданий с выплатами",
+  "scripts": {
+    "dev": "npx --yes serve public -l 3000",
+    "start": "npx --yes serve public -l $PORT"
+  }
+}
