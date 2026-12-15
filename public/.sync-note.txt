@@ -1,1 +1,0 @@
-public/index.html — копия cashsugar.html. После правок макета синхронизировать: cp cashsugar.html public/index.html
